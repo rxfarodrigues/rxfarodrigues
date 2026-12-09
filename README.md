@@ -1,23 +1,10 @@
 ## Olá, eu sou o Rafael 👋
 
-Sou **desenvolvedor Full Stack** no Brasil, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Gosto de entender o problema de negócio antes de escrever a primeira linha de código, porque software bom é o que resolve a dor certa de forma simples de manter.
+Sou **desenvolvedor Full Stack** no Brasil, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos.
 
-Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos. No dia a dia, trabalho com especificação antes do código, decisões técnicas documentadas, testes automatizados e integração contínua em cada entrega.
+Gosto de entender o problema de negócio antes de escrever a primeira linha de código, traduzindo necessidades em requisitos claros e priorizando o que gera valor primeiro. Transito entre banco de dados, backend, frontend e infraestrutura sem perder a visão do produto como um todo, e cuido para que o que entrego seja sustentável: código legível, testes automatizados, revisão, decisões técnicas documentadas e integração contínua, sempre em entregas pequenas e frequentes, com feedback rápido.
 
-### Como eu trabalho
-
-- 🎯 **Foco no problema:** começo pelo porquê, traduzo necessidades de negócio em requisitos claros e priorizo o que gera valor primeiro
-- 🧩 **Visão de ponta a ponta:** transito entre banco de dados, backend, frontend e infraestrutura sem perder a visão do produto como um todo
-- 📐 **Qualidade sustentável:** código legível, testes, revisão e documentação das decisões, para que o time consiga evoluir o sistema com segurança
-- 🚀 **Entrega contínua:** prefiro entregas pequenas e frequentes, com feedback rápido, a grandes lançamentos arriscados
-
-### Soft skills
-
-- 🤝 **Comunicação clara:** explico decisões técnicas para pessoas técnicas e não técnicas, e alinho expectativas desde o início
-- 👥 **Trabalho em equipe:** colaboro em times multidisciplinares, faço e recebo code review com respeito e gosto de compartilhar conhecimento
-- 🧠 **Resolução de problemas:** investigo a causa raiz em vez de remediar sintomas, e equilibro o ideal técnico com o prazo real
-- 🗂️ **Organização e autonomia:** conduzo demandas do levantamento à produção, com responsabilidade sobre o resultado
-- 📚 **Aprendizado contínuo:** estudo e adoto novas ferramentas quando elas resolvem um problema de verdade, não por moda
+Comunico decisões técnicas com clareza para pessoas técnicas e não técnicas, alinho expectativas desde o início e gosto de trabalhar em times multidisciplinares, fazendo e recebendo code review com respeito e compartilhando conhecimento. Investigo a causa raiz dos problemas em vez de remediar sintomas, equilibro o ideal técnico com o prazo real e conduzo demandas com autonomia, do levantamento à produção, assumindo responsabilidade pelo resultado. Estou sempre aprendendo e adoto novas ferramentas quando elas resolvem um problema de verdade.
 
 ### Stack
 
@@ -33,7 +20,5 @@ Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA apl
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### Atividade
 
 <img height="165" src="https://streak-stats.demolab.com?user=rxfarodrigues&locale=pt_BR&hide_border=true" alt="Sequência de contribuições no GitHub" />
