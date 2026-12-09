@@ -4,8 +4,6 @@ Sou **desenvolvedor Full Stack**, atuando na **Elev**, e construo produtos web d
 
 Gosto de entender o problema de negócio antes de escrever a primeira linha de código, traduzindo necessidades em requisitos claros e priorizando o que gera valor primeiro. Transito entre banco de dados, backend, frontend e infraestrutura sem perder a visão do produto como um todo, e cuido para que o que entrego seja sustentável: código legível, testes automatizados, revisão, decisões técnicas documentadas e integração contínua, sempre em entregas pequenas e frequentes, com feedback rápido.
 
-Comunico decisões técnicas com clareza para pessoas técnicas e não técnicas, alinho expectativas desde o início e gosto de trabalhar em times multidisciplinares, fazendo e recebendo code review com respeito e compartilhando conhecimento. Investigo a causa raiz dos problemas em vez de remediar sintomas, equilibro o ideal técnico com o prazo real e conduzo demandas com autonomia, do levantamento à produção, assumindo responsabilidade pelo resultado. Estou sempre aprendendo e adoto novas ferramentas quando elas resolvem um problema de verdade.
-
 ### Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
