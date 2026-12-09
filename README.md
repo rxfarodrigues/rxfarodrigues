@@ -1,4 +1,4 @@
-## Rafael Rodrigues Carvalho 👋
+## Rafael Rodrigues Carvalho 
 
 Sou **desenvolvedor Full Stack**, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos.
 
