@@ -1,7 +1,23 @@
 ## Olá, eu sou o Rafael 👋
 
-Desenvolvedor **Full Stack** no Brasil, atuando na **Elev**. Construo produtos web de ponta a ponta — do modelo de dados e APIs até a interface — com foco em sistemas B2B, automação e IA aplicada a problemas reais de negócio.
+Sou **desenvolvedor Full Stack** no Brasil, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Gosto de entender o problema de negócio antes de escrever a primeira linha de código, porque software bom é o que resolve a dor certa de forma simples de manter.
 
+Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos. No dia a dia, trabalho com especificação antes do código, decisões técnicas documentadas, testes automatizados e integração contínua em cada entrega.
+
+### Como eu trabalho
+
+- 🎯 **Foco no problema:** começo pelo porquê, traduzo necessidades de negócio em requisitos claros e priorizo o que gera valor primeiro
+- 🧩 **Visão de ponta a ponta:** transito entre banco de dados, backend, frontend e infraestrutura sem perder a visão do produto como um todo
+- 📐 **Qualidade sustentável:** código legível, testes, revisão e documentação das decisões, para que o time consiga evoluir o sistema com segurança
+- 🚀 **Entrega contínua:** prefiro entregas pequenas e frequentes, com feedback rápido, a grandes lançamentos arriscados
+
+### Soft skills
+
+- 🤝 **Comunicação clara:** explico decisões técnicas para pessoas técnicas e não técnicas, e alinho expectativas desde o início
+- 👥 **Trabalho em equipe:** colaboro em times multidisciplinares, faço e recebo code review com respeito e gosto de compartilhar conhecimento
+- 🧠 **Resolução de problemas:** investigo a causa raiz em vez de remediar sintomas, e equilibro o ideal técnico com o prazo real
+- 🗂️ **Organização e autonomia:** conduzo demandas do levantamento à produção, com responsabilidade sobre o resultado
+- 📚 **Aprendizado contínuo:** estudo e adoto novas ferramentas quando elas resolvem um problema de verdade, não por moda
 
 ### Stack
 
@@ -20,8 +36,4 @@ Desenvolvedor **Full Stack** no Brasil, atuando na **Elev**. Construo produtos w
 
 ### Atividade
 
-<p>
-  <img height="165" src="https://streak-stats.demolab.com?user=rxfarodrigues&locale=pt_BR&hide_border=true" alt="Sequência de contribuições" />
-</p>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rxfarodrigues&hide_border=true&area=true" alt="Gráfico de contribuições" />
+<img height="165" src="https://streak-stats.demolab.com?user=rxfarodrigues&locale=pt_BR&hide_border=true" alt="Sequência de contribuições no GitHub" />
