@@ -2,10 +2,6 @@
 
 Desenvolvedor **Full Stack** no Brasil, atuando na **Elev**. Construo produtos web de ponta a ponta — do modelo de dados e APIs até a interface — com foco em sistemas B2B, automação e IA aplicada a problemas reais de negócio.
 
-- 🛠️ Hoje: sistemas de vendas, estoque e atendimento na Elev, com assistentes de IA integrados ao produto
-- 🚀 Produto próprio: **Captalead**, plataforma de prospecção B2B automatizada
-- 🎮 Contribuidor do [OrbitPlay API](https://github.com/EricMariano/orbitplay-api), backend de uma plataforma de playtesting de jogos
-- 📐 Trabalho com especificação antes do código (SPEC, ADR, tarefas testáveis) e CI em todo PR
 
 ### Stack
 
