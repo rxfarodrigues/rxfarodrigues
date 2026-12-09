@@ -1,6 +1,6 @@
 ## Olá, eu sou o Rafael 👋
 
-Sou **desenvolvedor Full Stack** no Brasil, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos.
+Sou **desenvolvedor Full Stack**, atuando na **Elev**, e construo produtos web de ponta a ponta: da conversa com quem vai usar o sistema até a modelagem de dados, as APIs, a interface e o deploy. Atuo principalmente em **sistemas B2B**, **automação de processos** e **IA aplicada**, integrando modelos de linguagem a produtos reais de forma segura, com custo controlado e resultados que podem ser medidos.
 
 Gosto de entender o problema de negócio antes de escrever a primeira linha de código, traduzindo necessidades em requisitos claros e priorizando o que gera valor primeiro. Transito entre banco de dados, backend, frontend e infraestrutura sem perder a visão do produto como um todo, e cuido para que o que entrego seja sustentável: código legível, testes automatizados, revisão, decisões técnicas documentadas e integração contínua, sempre em entregas pequenas e frequentes, com feedback rápido.
 
